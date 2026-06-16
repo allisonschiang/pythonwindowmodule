@@ -1,0 +1,26 @@
+{
+  "$schema": "https://dl.viam.dev/module.schema.json",
+  "module_id": "allisonorg:pythonwindowmodule",
+  "visibility": "public",
+  "url": "",
+  "description": "Modular arm component: arm",
+  "models": [
+    {
+      "api": "rdk:component:arm",
+      "model": "allisonorg:pythonwindowmodule:arm",
+      "markdown_link": "allisonorg_pythonwindowmodule_arm.md"
+    }
+  ],
+  "applications": null,
+  "markdown_link": "README.md",
+  "entrypoint": "dist/main.exe",
+  "first_run": "",
+  "build": {
+    "build": "build.bat",
+    "setup": "setup.bat",
+    "path": "dist/archive.tar.gz",
+    "arch": [
+      "windows/amd64"
+    ]
+  }
+}
